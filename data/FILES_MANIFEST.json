@@ -1,0 +1,32 @@
+[
+  {
+    "path": "README.md",
+    "bytes": 837,
+    "sha256": "f7d9a22db73071e68655d4a5ff31a6448252edb0c76915de92cd635fd36ab815"
+  },
+  {
+    "path": "contracts/factory/metadata.json",
+    "bytes": 822,
+    "sha256": "d9cea0ebc3d510768b28e69f068f76ad43b0d3ac9f7b85a06b4b00b8a06706bf"
+  },
+  {
+    "path": "contracts/pool/metadata.json",
+    "bytes": 822,
+    "sha256": "06d8de28c439c0a1b52235b148fe9134949031e38892ad1e5912328bbda34284"
+  },
+  {
+    "path": "data/FULL_INFO.json",
+    "bytes": 4423,
+    "sha256": "565b4885bb13d0cf7c08ad70a8560e0eab01630d353347288deed16e4d73e4b2"
+  },
+  {
+    "path": "docs/CONTRACT_ADDRESSES.md",
+    "bytes": 524,
+    "sha256": "cfd9ae13d2ff99b6b785b6f323352439be7e8bd4361037647fe6ea47073d9332"
+  },
+  {
+    "path": "docs/FULL_INFO.md",
+    "bytes": 1874,
+    "sha256": "8ed5d12e6aa43848e3ca4e8045f6783468e4150d92add6f37ecf9cd8809fb1e5"
+  }
+]

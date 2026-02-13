@@ -1,0 +1,25 @@
+{
+  "address": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+  "code": {
+    "address": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+    "etherscan_code_url": "https://etherscan.io/address/0x1F98431c8aD98523631AE4a59f267346ea31F984#code",
+    "contract_name": null,
+    "compiler_version": null,
+    "optimization": null,
+    "language": null
+  },
+  "creator": {
+    "address": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+    "etherscan_address_url": "https://etherscan.io/address/0x1F98431c8aD98523631AE4a59f267346ea31F984"
+  },
+  "deploy": {},
+  "runtime_code": {
+    "size_bytes": 24535,
+    "keccak256": "0x4d7b8525cd5d14343fa67a732fba5b24cddba11620ca88392f4ec6c52f91fd69",
+    "sha256": "fd5e0ec0633afeb92b2f6b6cac36e13a9732bd1914f8158a78f127d51d54a572"
+  },
+  "files": {
+    "source": null,
+    "abi": null
+  }
+}

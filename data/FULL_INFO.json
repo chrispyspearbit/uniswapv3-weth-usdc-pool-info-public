@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-02-13T16:37:24+00:00",
+  "rpc": "https://ethereum.publicnode.com",
+  "snapshot": {
+    "block": 24449099,
+    "block_timestamp": 1771000631,
+    "block_timestamp_utc": "2026-02-13T16:37:11+00:00"
+  },
+  "target": {
+    "protocol": "Uniswap v3",
+    "chain": "ethereum",
+    "pair": "WETH/USDC",
+    "fee_tier": 500,
+    "pool_address": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+    "factory": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+    "token_WETH": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    "token_USDC": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+  },
+  "contracts": {
+    "pool": {
+      "address": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "code": {
+        "address": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+        "etherscan_code_url": "https://etherscan.io/address/0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640#code",
+        "contract_name": null,
+        "compiler_version": null,
+        "optimization": null,
+        "language": null
+      },
+      "creator": {
+        "address": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+        "etherscan_address_url": "https://etherscan.io/address/0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640"
+      },
+      "deploy": {},
+      "runtime_code": {
+        "size_bytes": 22142,
+        "keccak256": "0xa981b66c747a3d9fa29d7e200d5faaa2826960523d0e5a0df8148e8868c480b4",
+        "sha256": "92ba07e5b9a121271e3cb6ff1984114eab00dd64f05bd5701682da1a0f3d6afb"
+      },
+      "files": {
+        "source": null,
+        "abi": null
+      }
+    },
+    "factory": {
+      "address": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+      "code": {
+        "address": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+        "etherscan_code_url": "https://etherscan.io/address/0x1F98431c8aD98523631AE4a59f267346ea31F984#code",
+        "contract_name": null,
+        "compiler_version": null,
+        "optimization": null,
+        "language": null
+      },
+      "creator": {
+        "address": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+        "etherscan_address_url": "https://etherscan.io/address/0x1F98431c8aD98523631AE4a59f267346ea31F984"
+      },
+      "deploy": {},
+      "runtime_code": {
+        "size_bytes": 24535,
+        "keccak256": "0x4d7b8525cd5d14343fa67a732fba5b24cddba11620ca88392f4ec6c52f91fd69",
+        "sha256": "fd5e0ec0633afeb92b2f6b6cac36e13a9732bd1914f8158a78f127d51d54a572"
+      },
+      "files": {
+        "source": null,
+        "abi": null
+      }
+    }
+  },
+  "pool_onchain_state": {
+    "address": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+    "fee": 500,
+    "tickSpacing": 10,
+    "token0": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+    "liquidity": 10396352710040067282,
+    "slot0": {
+      "sqrtPriceX96": 1744881721981682705871307794986885,
+      "tick": 200007,
+      "observationIndex": 609,
+      "observationCardinality": 723,
+      "observationCardinalityNext": 723,
+      "feeProtocol": 68,
+      "unlocked": true
+    }
+  },
+  "pricing": {
+    "ETH/USD": {
+      "feed": "0x5f4eC3Df9cbd43714FE2740f5E3616155c5b8419",
+      "price": 2057.33158605,
+      "updated_at": 1771000331,
+      "updated_at_utc": "2026-02-13T16:32:11+00:00"
+    },
+    "USDC/USD": {
+      "feed": "0x8fFfFfd4AfB6115b954Bd326cbe7B4BA576818f6",
+      "price": 0.99985775,
+      "updated_at": 1770969647,
+      "updated_at_utc": "2026-02-13T08:00:47+00:00"
+    }
+  },
+  "tvl": {
+    "usd": 81629685.99349926,
+    "parts": [
+      {
+        "token": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+        "symbol": "WETH",
+        "decimals": 18,
+        "balance_raw": "17148981515483743497460",
+        "amount": 17148.98151548374,
+        "price_usd": 2057.33158605,
+        "price_source": "chainlink:ETH/USD (assume WETH==ETH)",
+        "value_usd": 35281141.3403923
+      },
+      {
+        "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+        "symbol": "USDC",
+        "decimals": 6,
+        "balance_raw": "46355138671583",
+        "amount": 46355138.671583,
+        "price_usd": 0.99985775,
+        "price_source": "chainlink:USDC/USD",
+        "value_usd": 46348544.653106965
+      }
+    ]
+  },
+  "references": {
+    "pool_etherscan": "https://etherscan.io/address/0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640#code",
+    "factory_etherscan": "https://etherscan.io/address/0x1F98431c8aD98523631AE4a59f267346ea31F984#code"
+  }
+}
